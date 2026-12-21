@@ -5,7 +5,7 @@ slug: "how-to-protect-your-privacy-online"
 heroAlt: "How to Protect Your Privacy Online visual cover image"
 description: "Explore how to protect your privacy online in this detailed guide, offering insights, strategies, and practical tips to enhance your understanding and application of the topic."
 pubDate: 2025-04-11
-updatedDate: 2025-04-11
+updatedDate: 2026-12-21
 tags:
   - "protect"
   - "your"
@@ -101,6 +101,7 @@ Take proactive steps to understand what information about you is publicly availa
 
 - **Google Yourself:** Conduct regular Google searches using your name and variations of your name to identify any publicly available information.
 - **Use Data Removal Services:** Consider using data removal services to delete old accounts, remove your information from data broker websites, and manage your online reputation.
+- **Try a Local Removal Tool:** [Fuck Data Brokers](https://databrokers.dev/) ([source](https://github.com/gary23w/f-ck_data_brokers)) is a free, MIT-licensed Python tool that prepares and optionally sends opt-out and deletion requests through your own mailbox. It does not search broker sites or prove deletion, so review recipients and fields, then verify outcomes.
 
 ## Conclusion: Taking Control of Your Online Privacy
 
